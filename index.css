@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+  Note: In the web preview, these directives are ignored and the CDN takes over.
+  During the .exe build (npm run build), Vite/PostCSS will process these correctly.
+*/
+
+body {
+    @apply bg-slate-50 font-sans;
+}
